@@ -1,35 +1,4 @@
-// Blog page: category tabs over the posts.
 // Post pages: a table of contents, "Listen to article", and "Share".
-// Each part checks that its elements exist, so one file serves both pages.
-
-/* ---------- blog ---------- */
-const grid = document.getElementById("posts");
-
-if (grid) {
-  const posts = [...grid.children];
-  const tabs = document.querySelector(".tabs");
-
-  // One tab per category, in the order they first appear in the list.
-  const names = ["All", ...new Set(posts.map((p) => p.dataset.category).filter(Boolean))];
-  tabs.replaceChildren(...names.map((name) => {
-    const tab = document.createElement("button");
-    tab.type = "button";
-    tab.className = "tab";
-    tab.textContent = name;
-    tab.setAttribute("aria-pressed", name === "All");
-    tab.addEventListener("click", () => {
-      tabs.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", t === tab));
-      posts.forEach((post) => { post.hidden = name !== "All" && post.dataset.category !== name; });
-    });
-    return tab;
-  }));
-
-  // The tabs only work with JS, so they stay hidden without it, and while
-  // there's nothing to sort.
-  tabs.hidden = posts.length === 0;
-}
-
-/* ---------- post pages ---------- */
 const article = document.querySelector(".article-body");
 
 if (article) {

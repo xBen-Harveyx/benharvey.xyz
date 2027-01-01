@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Blog &ndash; Ben</title>
+  <title>Blog &ndash; Ben Harvey</title>
   <meta name="description" content="Ben's blog: things I found interesting enough to write down.">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
   <script src="transitions.js"></script>
-  <script src="script.js" defer></script>
   <script src="ascii.js" defer></script>
   <script src="components.js" defer></script>
 </head>
@@ -25,22 +25,28 @@
   <main class="blog">
     <h1 class="blog-title"><span class="grad-text"><span class="rotator" data-words="Blog, Notes, Ramblings, Rants, Brain dumps" data-label="Blog">Blog</span></span></h1>
 
-    <div class="tabs" role="group" aria-label="Categories" hidden></div>
-
     <!-- Newest first. To add a post, copy a file in posts/ and add an <li> like
-         this one inside the list. data-category sets its tab. Covers cycle
-         through six gradients; put an <img> inside the .cover span to use a
-         picture instead.
+         this one inside the list. Covers cycle through six gradients; put an
+         <img> inside the .cover span to use a picture instead.
 
-      <li data-category="Category">
+      <li>
         <a class="post-card" href="posts/your-post.html">
           <span class="cover" aria-hidden="true"></span>
           <span class="post-title">Post title</span>
-          <span class="post-meta"><span>Category</span><time datetime="2026-10-11">Oct 11, 2026</time></span>
+          <span class="post-meta"><time datetime="2026-10-11">Oct 11, 2026</time></span>
         </a>
       </li>
     -->
     <ul class="post-grid" id="posts">
+      <li>
+        <a class="post-card" href="posts/why-not-social-media.html">
+          <span class="cover" aria-hidden="true">
+		<img src="img/bp1.png" alt="Funny AI Man">
+          </span>
+          <span class="post-title">Why Not Social Media?</span>
+          <span class="post-meta"><time datetime="2027-01-01">Jan 1, 2027</time></span>
+        </a>
+      </li>
     </ul>
     <p class="blog-empty">Nothing here yet.</p>
   </main>
