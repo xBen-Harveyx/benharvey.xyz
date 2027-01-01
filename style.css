@@ -214,29 +214,7 @@ code {
 /* ---------- blog list, after OpenAI News ---------- */
 .blog { max-width: 1120px; padding: 56px 0 96px; }
 /* Same size as the "I build" line on the home page */
-.blog-title { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 24px; }
-
-/* Category tabs, built by script.js from each post's data-category */
-.tabs {
-  display: flex;
-  gap: 8px 28px;
-  margin-bottom: 40px;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
-.tab {
-  flex: none;
-  padding: 0;
-  font: inherit;
-  font-size: 1.05rem;
-  font-weight: 500;
-  color: var(--faint);
-  background: none;
-  border: 0;
-  cursor: pointer;
-  transition: color 0.15s;
-}
-.tab:hover, .tab[aria-pressed="true"] { color: var(--text); }
+.blog-title { font-size: 2.1rem; font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; margin: 0 0 40px; }
 
 /* As many ~150px cards per row as fit: about six on a desktop, two on a phone. */
 .post-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 36px 18px; margin: 0; padding: 0; list-style: none; }
@@ -276,9 +254,8 @@ code {
 .article { max-width: 1120px; padding: 72px 0 112px; }
 
 .article-head { max-width: 760px; margin: 0 auto; text-align: center; }
-.article-meta { display: flex; justify-content: center; gap: 14px; margin-bottom: 26px; font-size: 0.9rem; }
-.article-meta span { color: var(--faint); }
-.article-head h1 { margin: 0 0 22px; font-size: clamp(2.4rem, 6vw, 3.6rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; }
+.article-meta { display: flex; justify-content: center; margin-bottom: 26px; font-size: 0.9rem; color: var(--faint); }
+.article-head h1 { margin: 0 0 22px; font-size: clamp(1.9rem, 3.5vw, 2.35rem); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
 .dek { max-width: 560px; margin: 0 auto; font-size: 1.05rem; text-wrap: balance; }
 
 .article-bar {
@@ -351,7 +328,7 @@ code {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .link-btn, .tab, .cover, .listen-icon { transition: none; }
+  .link-btn, .cover, .listen-icon { transition: none; }
   .grad-text, .rotator-cursor { animation: none; }
 }
 
